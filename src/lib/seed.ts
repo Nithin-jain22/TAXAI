@@ -1,0 +1,237 @@
+import {
+  Item,
+  Party,
+  Invoice,
+  PurchaseClaim,
+  Expense,
+  CashBankTxn,
+  StaffMember,
+} from "./types";
+
+const today = new Date().toISOString().slice(0, 10);
+
+export const SEED_CATEGORIES = [
+  "Electronics",
+  "Accessories",
+  "Stationery",
+  "Services",
+  "FMCG",
+];
+
+export const SEED_ITEMS: Item[] = [
+  {
+    id: "itm-1",
+    name: "Wireless Bluetooth Mouse",
+    category: "Electronics",
+    hsnSac: "84716060",
+    unit: "PCS",
+    gstRate: 18,
+    purchasePrice: 420,
+    sellingPrice: 699,
+    stockQty: 24,
+    lowStockAlert: 5,
+  },
+  {
+    id: "itm-2",
+    name: "USB-C Fast Charger 65W",
+    category: "Accessories",
+    hsnSac: "85044090",
+    unit: "PCS",
+    gstRate: 18,
+    purchasePrice: 780,
+    sellingPrice: 1299,
+    stockQty: 15,
+    lowStockAlert: 4,
+  },
+  {
+    id: "itm-3",
+    name: "A4 Copier Paper Ream (500 Sheets)",
+    category: "Stationery",
+    hsnSac: "48025690",
+    unit: "BOX",
+    gstRate: 12,
+    purchasePrice: 210,
+    sellingPrice: 310,
+    stockQty: 3,
+    lowStockAlert: 5,
+  },
+  {
+    id: "itm-4",
+    name: "Laptop Servicing & OS Setup",
+    category: "Services",
+    hsnSac: "998713",
+    unit: "HRS",
+    gstRate: 18,
+    purchasePrice: 150,
+    sellingPrice: 800,
+    stockQty: 999,
+    lowStockAlert: 0,
+  },
+];
+
+export const SEED_PARTIES: Party[] = [
+  {
+    id: "pty-1",
+    name: "Sri Venkateswara Enterprises",
+    partyType: "CUSTOMER",
+    phone: "9845012345",
+    gstin: "29AABCS1429B1ZB",
+    stateCode: "29",
+    balance: 4500,
+  },
+  {
+    id: "pty-2",
+    name: "TechDistribute India Pvt Ltd",
+    partyType: "SUPPLIER",
+    phone: "9820198765",
+    gstin: "27AAACT2727Q1ZV",
+    stateCode: "27",
+    balance: -12000,
+  },
+];
+
+export const SEED_INVOICES: Invoice[] = [
+  {
+    id: "inv-1",
+    invoiceNo: "TX-2627-001",
+    invoiceDate: today,
+    partyId: "pty-1",
+    partyName: "Sri Venkateswara Enterprises",
+    partyGstin: "29AABCS1429B1ZB",
+    partyStateCode: "29",
+    isB2B: true,
+    paymentMode: "BANK_UPI",
+    taxableTotal: 3495,
+    cgstTotal: 314.55,
+    sgstTotal: 314.55,
+    igstTotal: 0,
+    grandTotal: 4124.1,
+    totalCogs: 2100,
+    grossProfit: 1395,
+    items: [
+      {
+        itemId: "itm-1",
+        name: "Wireless Bluetooth Mouse",
+        hsnSac: "84716060",
+        qty: 5,
+        unit: "PCS",
+        unitPurchasePrice: 420,
+        unitSellingPrice: 699,
+        discountPct: 0,
+        gstRate: 18,
+        taxableValue: 3495,
+        cgst: 314.55,
+        sgst: 314.55,
+        igst: 0,
+        lineTotal: 4124.1,
+        lineCogs: 2100,
+        lineProfit: 1395,
+      },
+    ],
+  },
+];
+
+export const SEED_PURCHASES: PurchaseClaim[] = [
+  {
+    id: "pur-1",
+    vendorName: "TechDistribute India Pvt Ltd",
+    vendorGstin: "27AAACT2727Q1ZV",
+    invoiceNo: "TD-2026-8841",
+    invoiceDate: today,
+    hsnSac: "84716060",
+    description: "Wholesale Stock Purchase - Mice & Chargers",
+    claimType: "ITC_ELIGIBLE_INPUT",
+    taxableValue: 18500,
+    gstRate: 18,
+    cgst: 0,
+    sgst: 0,
+    igst: 3330,
+    totalAmount: 21830,
+    paymentMode: "BANK_UPI",
+    source: "INVENTORY",
+  },
+  {
+    id: "pur-2",
+    vendorName: "Croma Retail Bengaluru",
+    vendorGstin: "29AAACI1234F1Z5",
+    invoiceNo: "CR-BLR-902",
+    invoiceDate: today,
+    hsnSac: "84713010",
+    description: "Billing Counter Barcode Scanner & Thermal Printer",
+    claimType: "ITC_ELIGIBLE_CAPITAL",
+    taxableValue: 9500,
+    gstRate: 18,
+    cgst: 855,
+    sgst: 855,
+    igst: 0,
+    totalAmount: 11210,
+    paymentMode: "BANK_UPI",
+    source: "MANUAL",
+  },
+];
+
+export const SEED_EXPENSES: Expense[] = [
+  {
+    id: "exp-1",
+    expenseDate: today,
+    category: "Shop Rent",
+    description: "Monthly Commercial Shop Rent",
+    amount: 12000,
+    paymentMode: "BANK_UPI",
+    taxClaimEligible: true,
+  },
+  {
+    id: "exp-2",
+    expenseDate: today,
+    category: "Electricity & Internet",
+    description: "BESCOM & Broadband Bill",
+    amount: 2400,
+    paymentMode: "BANK_UPI",
+    taxClaimEligible: true,
+  },
+];
+
+export const SEED_CASH_BANK: CashBankTxn[] = [
+  {
+    id: "cb-1",
+    txnDate: today,
+    account: "BANK_UPI",
+    direction: "IN",
+    amount: 4124.1,
+    category: "POS Sale",
+    note: "Invoice TX-2627-001 (Sri Venkateswara Enterprises)",
+  },
+  {
+    id: "cb-2",
+    txnDate: today,
+    account: "BANK_UPI",
+    direction: "OUT",
+    amount: 12000,
+    category: "Expense",
+    note: "Monthly Commercial Shop Rent",
+  },
+];
+
+export const SEED_STAFF = (ownerPhone: string): StaffMember[] => [
+  {
+    id: "stf-1",
+    name: "Business Owner",
+    phone: ownerPhone,
+    role: "OWNER",
+    active: true,
+  },
+  {
+    id: "stf-2",
+    name: "Ramesh (Counter Cashier)",
+    phone: "9900112233",
+    role: "BILLING_STAFF",
+    active: true,
+  },
+  {
+    id: "stf-3",
+    name: "CA Priya Sharma",
+    phone: "9880445566",
+    role: "CA_AUDITOR",
+    active: true,
+  },
+];
