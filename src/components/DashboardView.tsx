@@ -65,7 +65,7 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
     return (
       <div className="min-h-[70vh] flex items-center justify-center">
         <div className="w-full max-w-sm bg-white p-7 rounded-2xl border border-slate-200 shadow-sm text-center space-y-4">
-          <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto">
+          <div className="w-12 h-12 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center mx-auto">
             <Lock className="w-6 h-6" />
           </div>
           <div>
@@ -86,14 +86,14 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
                 setPinError("");
               }}
               placeholder="••••"
-              className="w-full px-4 py-3 border border-slate-300 rounded-xl text-center text-2xl tracking-[0.6em] font-bold outline-none focus:ring-2 focus:ring-indigo-500"
+              className="w-full px-4 py-3 border border-slate-300 rounded-xl text-center text-2xl tracking-[0.6em] font-bold outline-none focus:ring-2 focus:ring-orange-500"
               autoFocus
               required
             />
             {pinError && <p className="text-xs text-rose-600">{pinError}</p>}
             <button
               type="submit"
-              className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-xl text-sm transition"
+              className="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-2.5 rounded-xl text-sm transition"
             >
               Unlock Dashboard
             </button>
@@ -166,7 +166,7 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
           </button>
           <button
             onClick={() => onNavigate("pos")}
-            className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-2"
+            className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-2"
           >
             <ShoppingCart className="w-4 h-4" /> New GST Bill
           </button>
@@ -182,9 +182,9 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
       {showChangePin && (
         <form
           onSubmit={handleSaveNewPin}
-          className="bg-indigo-50 border border-indigo-200 p-4 rounded-xl flex flex-wrap items-center gap-3"
+          className="bg-orange-50 border border-orange-200 p-4 rounded-xl flex flex-wrap items-center gap-3"
         >
-          <span className="text-xs font-semibold text-indigo-900">Set New 4-Digit PIN:</span>
+          <span className="text-xs font-semibold text-orange-900">Set New 4-Digit PIN:</span>
           <input
             type="password"
             inputMode="numeric"
@@ -192,12 +192,12 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
             value={newPin}
             onChange={(e) => setNewPin(e.target.value.replace(/\D/g, ""))}
             placeholder="4 digits"
-            className="w-28 px-3 py-1.5 border border-indigo-300 rounded-lg text-sm bg-white text-center tracking-widest"
+            className="w-28 px-3 py-1.5 border border-orange-300 rounded-lg text-sm bg-white text-center tracking-widest"
             required
           />
           <button
             type="submit"
-            className="bg-indigo-600 text-white px-3.5 py-1.5 rounded-lg text-xs font-medium"
+            className="bg-orange-600 text-white px-3.5 py-1.5 rounded-lg text-xs font-medium"
           >
             Save PIN
           </button>
@@ -215,7 +215,7 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
         <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
           <div className="flex items-center justify-between text-slate-500 text-xs font-medium uppercase">
             Total Sales (Incl. GST)
-            <ReceiptIndianRupee className="w-4 h-4 text-indigo-600" />
+            <ReceiptIndianRupee className="w-4 h-4 text-orange-600" />
           </div>
           <p className="text-2xl font-bold text-slate-900 mt-2">
             {formatINR(summary.totalSalesGrand)}
@@ -274,7 +274,7 @@ export function DashboardView({ onNavigate }: { onNavigate: (tab: string) => voi
             </div>
             <div className="flex justify-between py-2 text-base font-bold">
               <span>Net GST Payable / (Credit)</span>
-              <span className={summary.netGstPayable >= 0 ? "text-indigo-700" : "text-emerald-700"}>
+              <span className={summary.netGstPayable >= 0 ? "text-orange-700" : "text-emerald-700"}>
                 {formatINR(summary.netGstPayable)}
               </span>
             </div>

@@ -22,7 +22,7 @@ export function SalesView() {
 
       {/* Selected Invoice Preview & Reprint Panel */}
       {selectedInvoice && (
-        <div className="bg-white border-2 border-indigo-500 rounded-xl p-6 shadow-md">
+        <div className="bg-white border-2 border-orange-500 rounded-xl p-6 shadow-md">
           <div className="flex justify-between items-start mb-4">
             <div>
               <h3 className="text-xl font-bold text-slate-900">
@@ -172,7 +172,7 @@ export function SalesView() {
                 <tr
                   key={inv.id}
                   className={`hover:bg-slate-50 ${
-                    selectedInvoice?.id === inv.id ? "bg-indigo-50/60" : ""
+                    selectedInvoice?.id === inv.id ? "bg-orange-50/60" : ""
                   }`}
                 >
                   <td className="px-4 py-3 font-mono font-medium">{inv.invoiceNo}</td>
@@ -184,7 +184,7 @@ export function SalesView() {
                     )}
                   </td>
                   <td className="px-4 py-3">
-                    <span className="text-xs px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-medium">
+                    <span className="text-xs px-2 py-0.5 rounded bg-orange-50 text-orange-700 font-medium">
                       {inv.isB2B ? "B2B" : "B2C"}
                     </span>
                   </td>
@@ -200,7 +200,7 @@ export function SalesView() {
                         setSelectedInvoice(inv);
                         window.scrollTo({ top: 0, behavior: "smooth" });
                       }}
-                      className="inline-flex items-center gap-1.5 text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 px-2.5 py-1.5 rounded-lg font-medium"
+                      className="inline-flex items-center gap-1.5 text-xs bg-orange-50 hover:bg-orange-100 text-orange-700 border border-orange-200 px-2.5 py-1.5 rounded-lg font-medium"
                     >
                       <Eye className="w-3.5 h-3.5" /> View / Print
                     </button>

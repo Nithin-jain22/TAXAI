@@ -85,7 +85,7 @@ export function ItemsView() {
 
       {/* Add Category Quick Bar */}
       <div className="bg-white p-4 rounded-xl border border-slate-200 flex flex-wrap items-center gap-2">
-        <Tag className="w-4 h-4 text-indigo-600" />
+        <Tag className="w-4 h-4 text-orange-600" />
         <span className="text-xs font-semibold text-slate-600 uppercase">Categories:</span>
         {categories.map((c) => (
           <span key={c} className="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full">
@@ -117,7 +117,7 @@ export function ItemsView() {
         <form
           onSubmit={handleSubmit}
           className={`bg-white p-6 rounded-xl border shadow-sm space-y-4 ${
-            editingId ? "border-indigo-400 ring-2 ring-indigo-100" : "border-slate-200"
+            editingId ? "border-orange-400 ring-2 ring-orange-100" : "border-slate-200"
           }`}
         >
           <div className="flex items-center justify-between">
@@ -228,7 +228,7 @@ export function ItemsView() {
               className={`text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5 ${
                 editingId
                   ? "bg-emerald-600 hover:bg-emerald-700"
-                  : "bg-indigo-600 hover:bg-indigo-700"
+                  : "bg-orange-600 hover:bg-orange-700"
               }`}
             >
               {editingId ? (
@@ -264,7 +264,7 @@ export function ItemsView() {
             {items.map((item) => (
               <tr
                 key={item.id}
-                className={`hover:bg-slate-50 ${editingId === item.id ? "bg-indigo-50/60" : ""}`}
+                className={`hover:bg-slate-50 ${editingId === item.id ? "bg-orange-50/60" : ""}`}
               >
                 <td className="px-4 py-3 font-medium text-slate-900">{item.name}</td>
                 <td className="px-4 py-3 text-slate-600">{item.category}</td>
@@ -289,7 +289,7 @@ export function ItemsView() {
                       <button
                         onClick={() => startEdit(item)}
                         title="Edit item"
-                        className="text-slate-400 hover:text-indigo-600"
+                        className="text-slate-400 hover:text-orange-600"
                       >
                         <Pencil className="w-4 h-4" />
                       </button>

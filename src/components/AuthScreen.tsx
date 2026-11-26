@@ -72,10 +72,10 @@ export function AuthScreen() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-orange-950 to-slate-900 flex items-center justify-center p-4">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-2xl p-8">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-xl">
+          <div className="w-11 h-11 rounded-xl bg-orange-600 text-white flex items-center justify-center font-bold text-xl">
             T
           </div>
           <div>
@@ -84,8 +84,8 @@ export function AuthScreen() {
           </div>
         </div>
 
-        <div className="mb-6 rounded-lg bg-indigo-50 border border-indigo-100 p-3 text-xs text-indigo-800 flex items-start gap-2">
-          <Sparkles className="w-4 h-4 shrink-0 mt-0.5 text-indigo-600" />
+        <div className="mb-6 rounded-lg bg-orange-50 border border-orange-100 p-3 text-xs text-orange-800 flex items-start gap-2">
+          <Sparkles className="w-4 h-4 shrink-0 mt-0.5 text-orange-600" />
           <span>
             {useLiveSupabaseOtp
               ? "Live Supabase Phone OTP is enabled."
@@ -99,7 +99,7 @@ export function AuthScreen() {
               <label className="block text-sm font-medium text-slate-700 mb-1">
                 Mobile Number
               </label>
-              <div className="flex items-center border border-slate-300 rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-indigo-500">
+              <div className="flex items-center border border-slate-300 rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-orange-500">
                 <span className="px-3 py-3 bg-slate-100 text-slate-600 font-medium text-sm border-r border-slate-300">
                   +91
                 </span>
@@ -120,7 +120,7 @@ export function AuthScreen() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 transition"
+              className="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 transition"
             >
               <Phone className="w-4 h-4" />
               {loading ? "Sending OTP..." : "Send OTP"}
@@ -139,7 +139,7 @@ export function AuthScreen() {
                 value={otp}
                 onChange={(e) => setOtp(e.target.value.replace(/\D/g, ""))}
                 placeholder="123456"
-                className="w-full px-4 py-3 border border-slate-300 rounded-xl outline-none focus:ring-2 focus:ring-indigo-500 text-center text-xl tracking-[0.4em] font-semibold"
+                className="w-full px-4 py-3 border border-slate-300 rounded-xl outline-none focus:ring-2 focus:ring-orange-500 text-center text-xl tracking-[0.4em] font-semibold"
                 required
               />
             </div>

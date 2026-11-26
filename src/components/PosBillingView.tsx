@@ -222,7 +222,7 @@ export function PosBillingView() {
             {filteredItems.map((item) => (
               <div
                 key={item.id}
-                className="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-indigo-400 transition"
+                className="flex items-center justify-between p-3 rounded-lg border border-slate-200 hover:border-orange-400 transition"
               >
                 <div>
                   <p className="font-medium text-sm text-slate-900">{item.name}</p>
@@ -234,7 +234,7 @@ export function PosBillingView() {
                   <span className="font-semibold text-sm">{formatINR(item.sellingPrice)}</span>
                   <button
                     onClick={() => addToCart(item.id)}
-                    className="bg-indigo-600 hover:bg-indigo-700 text-white p-1.5 rounded-lg"
+                    className="bg-orange-600 hover:bg-orange-700 text-white p-1.5 rounded-lg"
                   >
                     <Plus className="w-4 h-4" />
                   </button>
@@ -404,7 +404,7 @@ export function PosBillingView() {
           <button
             disabled={computedLines.length === 0}
             onClick={handleCheckout}
-            className="w-full bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 text-white font-semibold py-3 rounded-xl transition"
+            className="w-full bg-orange-600 hover:bg-orange-700 disabled:bg-slate-300 text-white font-semibold py-3 rounded-xl transition"
           >
             Generate GST Invoice & Post to Ledger
           </button>

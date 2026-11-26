@@ -99,14 +99,14 @@ export function ExpensesView() {
             type="checkbox"
             checked={taxClaimEligible}
             onChange={(e) => setTaxClaimEligible(e.target.checked)}
-            className="accent-indigo-600"
+            className="accent-orange-600"
           />
           Deductible business expense for Income Tax (P&L / ITR)
         </label>
 
         <button
           type="submit"
-          className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5 md:col-span-2"
+          className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5 md:col-span-2"
         >
           <Plus className="w-4 h-4" /> Record Expense
         </button>

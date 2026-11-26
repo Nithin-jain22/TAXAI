@@ -98,7 +98,7 @@ export function PartiesView() {
         />
         <button
           type="submit"
-          className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5 md:col-span-2"
+          className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5 md:col-span-2"
         >
           <UserPlus className="w-4 h-4" /> Add Party
         </button>

@@ -179,7 +179,7 @@ export function PreAuditView() {
 
         <div className="bg-white p-4 rounded-xl border border-slate-200">
           <p className="text-xs text-slate-500 uppercase font-medium">Net GST Payable</p>
-          <p className="text-xl font-bold text-indigo-700 mt-1">
+          <p className="text-xl font-bold text-orange-700 mt-1">
             {formatINR(summary.netGstPayable)}
           </p>
           <p className="text-xs text-slate-500 mt-0.5">Output GST − Eligible ITC</p>
@@ -210,7 +210,7 @@ export function PreAuditView() {
               Add stock restocks, laptops, furniture, software, or any other business bill eligible for ITC / ITR claim.
             </p>
           </div>
-          <label className="cursor-pointer bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-2">
+          <label className="cursor-pointer bg-orange-50 hover:bg-orange-100 border border-orange-200 text-orange-700 px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-2">
             <Upload className="w-4 h-4" />
             {ocrLoading ? "Scanning..." : "Scan Bill Image (AI OCR)"}
             <input
@@ -223,7 +223,7 @@ export function PreAuditView() {
         </div>
 
         {ocrStatus && (
-          <div className="text-xs bg-indigo-50 text-indigo-800 px-3 py-2 rounded-lg flex items-center gap-2">
+          <div className="text-xs bg-orange-50 text-orange-800 px-3 py-2 rounded-lg flex items-center gap-2">
             <Sparkles className="w-4 h-4 shrink-0" />
             {ocrStatus}
           </div>
@@ -317,7 +317,7 @@ export function PreAuditView() {
               type="checkbox"
               checked={isInterState}
               onChange={(e) => setIsInterState(e.target.checked)}
-              className="accent-indigo-600"
+              className="accent-orange-600"
             />
             Inter-State Bill (IGST)
           </label>
@@ -326,7 +326,7 @@ export function PreAuditView() {
         <div className="flex justify-end">
           <button
             type="submit"
-            className="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5"
+            className="bg-orange-600 hover:bg-orange-700 text-white px-5 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5"
           >
             <Plus className="w-4 h-4" /> Add to Pre-Audit Purchase Register
           </button>

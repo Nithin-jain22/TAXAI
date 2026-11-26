@@ -28,9 +28,9 @@ export function StaffView() {
       </div>
 
       {/* Role Preview Switcher */}
-      <div className="bg-indigo-50 border border-indigo-200 p-4 rounded-xl flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2 text-sm text-indigo-900">
-          <Shield className="w-4 h-4 text-indigo-600" />
+      <div className="bg-orange-50 border border-orange-200 p-4 rounded-xl flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2 text-sm text-orange-900">
+          <Shield className="w-4 h-4 text-orange-600" />
           <span>
             <strong>Prototype Role Preview:</strong> Currently viewing as{" "}
             <span className="font-bold">{activeRole}</span>
@@ -43,7 +43,7 @@ export function StaffView() {
               onClick={() => setActiveRole(r)}
               className={`px-3 py-1.5 rounded-lg text-xs font-medium transition ${
                 activeRole === r
-                  ? "bg-indigo-600 text-white"
+                  ? "bg-orange-600 text-white"
                   : "bg-white text-slate-700 border border-slate-300"
               }`}
             >
@@ -82,7 +82,7 @@ export function StaffView() {
         </select>
         <button
           type="submit"
-          className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5"
+          className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center justify-center gap-1.5"
         >
           <UserPlus className="w-4 h-4" /> Invite Staff
         </button>
@@ -120,7 +120,7 @@ export function StaffView() {
                   {s.role !== "OWNER" && (
                     <button
                       onClick={() => toggleStaffActive(s.id)}
-                      className="text-xs text-indigo-600 hover:underline"
+                      className="text-xs text-orange-600 hover:underline"
                     >
                       {s.active ? "Disable" : "Enable"}
                     </button>

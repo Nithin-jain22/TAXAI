@@ -47,7 +47,7 @@ export function AppShell() {
       <aside className="w-full md:w-64 bg-slate-900 text-slate-200 flex flex-col shrink-0 no-print">
         <div className="p-5 border-b border-slate-800">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-lg bg-indigo-500 text-white flex items-center justify-center font-bold">
+            <div className="w-9 h-9 rounded-lg bg-orange-500 text-white flex items-center justify-center font-bold">
               T
             </div>
             <div className="min-w-0">
@@ -55,7 +55,7 @@ export function AppShell() {
               <p className="text-xs text-slate-400 truncate">{business?.businessName}</p>
             </div>
           </div>
-          <div className="mt-3 text-[11px] bg-slate-800 text-indigo-300 px-2.5 py-1 rounded-md inline-block">
+          <div className="mt-3 text-[11px] bg-slate-800 text-orange-300 px-2.5 py-1 rounded-md inline-block">
             Role: {activeRole.replace("_", " ")}
           </div>
         </div>
@@ -72,7 +72,7 @@ export function AppShell() {
                 onClick={() => setTab(item.id)}
                 className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition ${
                   tab === item.id
-                    ? "bg-indigo-600 text-white"
+                    ? "bg-orange-600 text-white"
                     : "text-slate-300 hover:bg-slate-800"
                 }`}
               >

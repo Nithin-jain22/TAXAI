@@ -56,7 +56,7 @@ export function OnboardingScreen() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
       <div className="w-full max-w-2xl bg-white rounded-2xl shadow-lg border border-slate-200 p-8">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
+          <div className="w-10 h-10 rounded-xl bg-orange-600 text-white flex items-center justify-center">
             <Building2 className="w-5 h-5" />
           </div>
           <div>
@@ -78,7 +78,7 @@ export function OnboardingScreen() {
                 value={businessName}
                 onChange={(e) => setBusinessName(e.target.value)}
                 placeholder="e.g., Sri Lakshmi Electronics"
-                className="w-full px-3 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none"
+                className="w-full px-3 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-orange-500 outline-none"
               />
             </div>
 
@@ -90,7 +90,7 @@ export function OnboardingScreen() {
                 value={gstin}
                 onChange={(e) => handleGstinChange(e.target.value)}
                 placeholder="29ABCDE1234F1Z5"
-                className="w-full px-3 py-2.5 border border-slate-300 rounded-lg uppercase focus:ring-2 focus:ring-indigo-500 outline-none"
+                className="w-full px-3 py-2.5 border border-slate-300 rounded-lg uppercase focus:ring-2 focus:ring-orange-500 outline-none"
               />
             </div>
 
@@ -193,7 +193,7 @@ export function OnboardingScreen() {
               type="checkbox"
               checked={loadDemoData}
               onChange={(e) => setLoadDemoData(e.target.checked)}
-              className="w-4 h-4 accent-indigo-600"
+              className="w-4 h-4 accent-orange-600"
             />
             <span className="text-sm text-slate-700">
               Pre-load sample items, parties, sales, purchases & expenses so I can test POS & Pre-Audit immediately
@@ -204,7 +204,7 @@ export function OnboardingScreen() {
 
           <button
             type="submit"
-            className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 transition"
+            className="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 transition"
           >
             <CheckCircle2 className="w-5 h-5" />
             Launch TaxAI Workspace
